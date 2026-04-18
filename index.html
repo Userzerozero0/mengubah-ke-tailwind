@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWISS / AVANT-GARDE | Premium Minimal Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'swiss-red': '#ff3333',
+                        'swiss-bg': '#ffffff',
+                        'swiss-text': '#111111',
+                        'swiss-line': 'rgba(17, 17, 17, 0.05)',
+                    },
+                    fontFamily: {
+                        'space': ['"Space Grotesk"', 'sans-serif'],
+                    },
+                    transitionTimingFunction: {
+                        'expo': 'cubic-bezier(0.19, 1, 0.22, 1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-swiss-bg text-swiss-text font-space overflow-x-hidden;
+            }
+            body::after {
+                content: "";
+                position: fixed;
+                inset: 0;
+                background-image: 
+                    linear-gradient(to right, rgba(17, 17, 17, 0.05) 0.5px, transparent 0.5px),
+                    linear-gradient(to bottom, rgba(17, 17, 17, 0.05) 0.5px, transparent 0.5px);
+                background-size: 5vw 5vw;
+                pointer-events: none;
+                z-index: 1000;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="w-[20px] h-[20px] rounded-full bg-swiss-red fixed pointer-events-none z-[9999] mix-blend-difference -translate-x-1/2 -translate-y-1/2 transition-transform duration-100 ease-out custom-cursor" id="cursor"></div>
+    <div class="text-[35vw] font-bold leading-[0.7] tracking-[-0.06em] fixed top-1/2 right-[-10vw] -translate-y-1/2 opacity-[0.03] pointer-events-none whitespace-nowrap z-[-1] max-lg:hidden bleed-text">SWISS</div>
+
+    <header class="h-screen p-[40px] flex flex-col justify-between max-lg:h-auto max-lg:px-[20px]">
+        <nav class="flex justify-between items-start">
+            <div class="text-[1.5rem] font-bold border-l-[10px] border-swiss-red pl-[20px] leading-none logo">MODERN<br>AVANT.</div>
+            <div class="font-bold uppercase text-[0.8rem] flex gap-[40px]">
+                <a href="#work" class="no-underline text-inherit">Index</a>
+                <a href="#about" class="no-underline text-inherit">Theory</a>
+                <a href="#contact" class="no-underline text-inherit">Signals</a>
+            </div>
+        </nav>
+
+        <div class="hero-main">
+            <p class="font-bold mb-[20px] text-[0.9rem]">[ DESIGN SYSTEM v2.0 ]</p>
+            <h1 class="font-bold leading-[0.85] tracking-[-0.05em] -ml-[0.5vw] text-[clamp(4rem,15vw,15rem)] max-lg:text-[clamp(3rem,12vw,6rem)] hero-title">PRECISION<br>OVER<br>ORNAMENT.</h1>
+        </div>
+
+        <div class="flex justify-between items-end max-lg:flex-col max-lg:items-start max-lg:gap-[30px] hero-footer">
+            <div class="flex gap-[80px] max-lg:flex-col max-lg:gap-[20px] stat-block">
+                <div class="stat-item">
+                    <span class="block text-[0.7rem] font-bold opacity-50 mb-[5px]">SECTOR</span>
+                    <p class="font-bold text-[1.2rem]">Visual Architecture</p>
+                </div>
+                <div class="stat-item">
+                    <span class="block text-[0.7rem] font-bold opacity-50 mb-[5px]">LOCATION</span>
+                    <p class="font-bold text-[1.2rem]">GMT +7:00</p>
+                </div>
+            </div>
+            <div class="text-right font-bold border-t border-[#111111] pt-[10px]">
+                SCROLL TO NAVIGATE
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="work" class="py-[200px] px-[40px] border-t-[0.5px] border-swiss-line max-lg:py-[100px] max-lg:px-[20px]">
+            <div class="grid grid-cols-12 gap-[20px] max-lg:grid-cols-1 asymmetric-layout">
+                <div class="col-[1/13] max-lg:col-auto mb-[100px]">
+                    <h2 class="text-[0.8rem] font-bold uppercase tracking-[0.2em] text-swiss-red">Selected Index</h2>
+                </div>
+
+                <!-- Work Item 01 -->
+                <div class="col-span-6 mb-[100px] relative cursor-pointer group work-item">
+                    <span class="absolute top-0 right-[-20px] text-[6rem] font-bold text-swiss-red opacity-10 leading-[0.8] work-number">01</span>
+                    <div class="w-full aspect-[4/5] bg-[#f5f5f5] overflow-hidden relative border-[0.5px] border-swiss-line work-img-container">
+                        <img src="assets/hero.png" alt="Project 1" class="w-full h-full object-cover transition-transform duration-1000 ease-expo group-hover:scale-105">
+                    </div>
+                    <div class="mt-[30px] work-info">
+                        <h3 class="text-[2.5rem] font-bold">KINETIC SYSTEM</h3>
+                        <span class="text-[0.8rem] font-normal mt-[5px] block category">Brand Identity / Digital</span>
+                    </div>
+                </div>
+
+                <!-- Work Item 02 -->
+                <div class="col-span-6 mb-[100px] relative cursor-pointer group mt-[15rem] max-lg:mt-[4rem] work-item offset">
+                    <span class="absolute top-0 right-[-20px] text-[6rem] font-bold text-swiss-red opacity-10 leading-[0.8] work-number">02</span>
+                    <div class="w-full aspect-[4/5] bg-[#f5f5f5] overflow-hidden relative border-[0.5px] border-swiss-line work-img-container">
+                        <img src="https://via.placeholder.com/800x1000?text=INTERFACE+SKELETON" alt="Project 2" class="w-full h-full object-cover transition-transform duration-1000 ease-expo group-hover:scale-105">
+                    </div>
+                    <div class="mt-[30px] work-info">
+                        <h3 class="text-[2.5rem] font-bold">VOID INTERFACE</h3>
+                        <span class="text-[0.8rem] font-normal mt-[5px] block category">Web Platform / Dev</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-[200px] px-[40px] border-t-[0.5px] border-swiss-line max-lg:py-[100px] max-lg:px-[20px]">
+            <div class="grid grid-cols-12 gap-[20px] max-lg:grid-cols-1 asymmetric-layout">
+                <div class="col-[4/10] max-lg:col-auto">
+                    <h2 class="text-[4rem] font-bold leading-[0.9] mb-[40px]">WE CRAFT<br>PLATFORMS,<br><span class="text-swiss-red">NOT PAGES.</span></h2>
+                    <p class="text-[1.5rem] leading-[1.4] font-light">Adhering to the principles of the International Typographic Style, we prioritize legibility and objectivity through strict grid-based composition.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="px-[40px] py-[100px] border-t-[0.5px] border-swiss-line flex justify-between items-end">
+        <div class="text-[5rem] font-bold tracking-[-0.05em] leading-[0.8]">LET'S<br>TALK.</div>
+        <div class="flex gap-[80px] font-bold uppercase text-[0.8rem]">
+            <a href="#" class="no-underline text-inherit">TWITTER</a>
+            <a href="#" class="no-underline text-inherit">DRIBBBLE</a>
+            <a href="#" class="no-underline text-inherit">EMAIL</a>
+        </div>
+    </footer>
+
+    <script>
+        // Custom Cursor Logic
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // Intersection Observer for staggered entry
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.work-item, .hero-title').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(50px)';
+            el.style.transition = 'all 1.2s cubic-bezier(0.19, 1, 0.22, 1)';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
